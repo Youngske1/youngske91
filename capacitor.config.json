@@ -1,0 +1,8 @@
+{
+  "appId": "app.familyledger.ledger",
+  "appName": "가족 가계부",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}

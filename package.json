@@ -1,0 +1,19 @@
+{
+  "name": "family-ledger-android",
+  "private": true,
+  "version": "1.0.0",
+  "description": "가족 가계부 — Capacitor 안드로이드 래퍼",
+  "scripts": {
+    "www": "node scripts/copy-www.mjs",
+    "android:first": "npm run www && npx cap add android",
+    "sync": "npm run www && npx cap sync",
+    "open:android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.2.0",
+    "@capacitor/core": "^7.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.2.0"
+  }
+}

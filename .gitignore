@@ -1,0 +1,7 @@
+node_modules/
+www/index.html
+android/app/build/
+android/.gradle/
+android/build/
+*.iml
+.DS_Store
